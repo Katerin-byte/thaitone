@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipes | Thai Gastronomy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Koulen&family=Albert+Sans:wght@400;600;700&family=Noto+Sans+Thai+Looped:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="contenedor-subpagina-recetas">
+        <header class="cabecera-subpagina-recetas">
+            <nav>
+                <a href="index-en.html" aria-label="Back to home">
+                    <img src="icons/icono-atras.svg" alt="">
+                </a>
+            </nav>
+            <h1>RECIPES</h1>
+            <p class="subtitulo-thai">สูตรอาหาร</p>
+            <div class="selector-idioma">
+                <ul>
+                    <li><a href="index-subpagina-recetas.html">ES</a></li>
+                    <li><a href="index-subpagina-recetas-en.html" class="idioma-activo">EN</a></li>
+                </ul>
+            </div>
+        </header>
+
+        <main>
+            <section class="filtros-sabor">
+                <button type="button" class="filtro activo" data-filtro="picante">
+                    <img src="icons/icono-picante.png" alt="">
+                    SPICY
+                </button>
+                <button type="button" class="filtro" data-filtro="salado">
+                    <img src="icons/icono-salado.png" alt="">
+                    SAVORY
+                </button>
+                <button type="button" class="filtro" data-filtro="dulce">
+                    <img src="icons/icono-dulce.png" alt="">
+                    SWEET
+                </button>
+                <button type="button" class="filtro" data-filtro="mixto">
+                    <img src="icons/icono-sabores-mixtos.png" alt="">
+                    MIXED
+                </button>
+            </section>
+
+            <section class="galeria-recetas">
+                <article class="tarjeta-receta" data-sabor="mixto">
+                    <img src="images/pad-thai-tarjeta-recetas-1.jpg" alt="Pad Thai, stir-fried noodles with shrimp and lime">
+                    <div class="info-receta">
+                        <h2>ผัดไทย</h2>
+                        <p class="nombre-plato">PAD THAI</p>
+                        <p class="nivel-picante" aria-label="Spice level: 1 of 5">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                        </p>
+                        <a href="#modal-pad-thai" aria-label="See full recipe for Pad Thai">→</a>
+                    </div>
+                </article>
+
+                <div class="modal" id="modal-pad-thai">
+                    <div class="modal-contenido">
+                        <a href="#" class="cerrar-modal" aria-label="Close recipe">×</a>
+                        <h2>Pad Thai</h2>
+                        <img src="images/pad-thai-tarjeta-recetas-1.jpg" alt="Pad Thai, stir-fried noodles with shrimp and lime">
+                        <h3>Ingredients</h3>
+                        <ul>
+                            <li>Rice noodles: 200 g</li>
+                            <li>Shrimp, chicken, or tofu: 200 g protein, to taste</li>
+                            <li>Eggs: 2</li>
+                            <li>Bean sprouts: 1 cup</li>
+                            <li>Garlic: 2 cloves, minced</li>
+                            <li>Green onion: 2 stalks, chopped</li>
+                            <li>Roasted peanuts: ¼ cup, crushed</li>
+                            <li>Lime: 1 or 2</li>
+                        </ul>
+
+                        <h3>Sauce ingredients</h3>
+                        <ul>
+                            <li>3 tbsp fish sauce (nam pla)</li>
+                            <li>2 tbsp tamarind paste</li>
+                            <li>2 tbsp palm sugar or brown sugar</li>
+                            <li>1 tbsp soy sauce, optional</li>
+                            <li>Chili, to taste</li>
+                        </ul>
+
+                        <p class="nota-receta">
+                            <strong>Note:</strong> Fish sauce and tamarind are what give Pad Thai most of its traditional flavor. If you can't find tamarind, you can use a small amount of lime juice and adjust the sugar, though the flavor will be different.
+                        </p>
+
+                        <h3>Instructions</h3>
+                        <ol>
+                            <li><strong>Soak the noodles.</strong> Soak the rice noodles in warm water for 20 to 30 minutes, or until pliable but still firm. Drain well.</li>
+                            <li><strong>Make the sauce.</strong> Mix the fish sauce, tamarind, and sugar. Stir until combined. Taste and adjust: it should be sweet-and-sour, salty, and slightly tangy.</li>
+                            <li><strong>Cook the protein.</strong> Heat a wok or large skillet with a little oil. Sauté the garlic, then add the shrimp, chicken, or tofu. Cook until done and set aside briefly.</li>
+                            <li><strong>Cook the noodles and egg.</strong> In the same pan, add the soaked noodles and the sauce. Stir-fry until they absorb the flavor. Push the noodles to one side, add the beaten eggs, and stir until set.</li>
+                            <li><strong>Add the extras.</strong> Return the protein to the pan. Add the bean sprouts and green onion. Stir-fry for 1–2 minutes, keeping the sprouts slightly crisp.</li>
+                            <li><strong>Serve.</strong> Serve immediately with crushed peanuts, lime wedges, and a bit of chili if you like. Squeeze the lime right before eating.</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <article class="tarjeta-receta" data-sabor="picante">
+                    <img src="images/tom-yum-goong-tarjeta-recetas-2.jpg" alt="Tom Yum Goong, spicy shrimp soup">
+                    <div class="info-receta">
+                        <h2>ต้มยำกุ้ง</h2>
+                        <p class="nombre-plato">TOM YUM GOONG</p>
+                        <p class="nivel-picante" aria-label="Spice level: 4 of 5">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                        </p>
+                        <a href="#modal-tom-yum-goong" aria-label="See full recipe for Tom Yum Goong">→</a>
+                    </div>
+                </article>
+
+                <div class="modal" id="modal-tom-yum-goong">
+                    <div class="modal-contenido">
+                        <a href="#" class="cerrar-modal" aria-label="Close recipe">×</a>
+                        <h2>Tom Yum Goong</h2>
+                        <img src="images/tom-yum-goong-tarjeta-recetas-2.jpg" alt="Tom Yum Goong, spicy shrimp soup">
+                        <p class="info-tiempo">Serves 2 · Approx. time: 30 minutes</p>
+
+                        <h3>Ingredients</h3>
+                        <ul>
+                            <li>Shrimp (Goong): 250–300 g, cleaned</li>
+                            <li>Lemongrass: 2 stalks, crushed and cut</li>
+                            <li>Galangal: 5–6 slices</li>
+                            <li>Kaffir lime leaves: 4–5 leaves, torn</li>
+                            <li>Mushrooms: 150 g, chopped</li>
+                            <li>Red chilies: 2–4, to taste</li>
+                            <li>Fresh cilantro: a handful</li>
+                        </ul>
+
+                        <h3>Broth and seasoning ingredients</h3>
+                        <ul>
+                            <li>750 ml water or shrimp stock</li>
+                            <li>2–3 tbsp lime juice</li>
+                            <li>1–2 tbsp fish sauce</li>
+                            <li>1 tsp sugar, optional</li>
+                            <li>1 small tomato, chopped (optional)</li>
+                            <li>1–2 tbsp Thai chili paste (nam prik pao), optional for a richer, slightly sweeter version</li>
+                        </ul>
+
+                        <h3>Instructions</h3>
+                        <ol>
+                            <li><strong>Prepare the herbs.</strong> Wash and cut the lemongrass, galangal, and chilies. Lightly crush the lemongrass to release its aroma and tear the kaffir lime leaves.</li>
+                            <li><strong>Make the aromatic broth.</strong> Bring the water or shrimp stock to a boil. Add the lemongrass, galangal, kaffir lime leaves, and chilies. Cook for 5–8 minutes so the broth absorbs the flavors.</li>
+                            <li><strong>Add the vegetables.</strong> Add the mushrooms and tomato, if using. Cook for 3–4 minutes until tender.</li>
+                            <li><strong>Cook the shrimp.</strong> Add the shrimp and cook for 2–4 minutes, depending on size, until pink and fully cooked.</li>
+                            <li><strong>Adjust the seasoning.</strong> Turn off the heat and add the lime juice and fish sauce. If you like, stir in the chili paste and a bit of sugar. Taste and adjust until you get the right balance of sour, spicy, and salty.</li>
+                            <li><strong>Serve.</strong> Serve hot in a bowl and garnish with fresh cilantro. You can pair the soup with steamed white rice.</li>
+                        </ol>
+
+                        <p class="nota-receta">
+                            <strong>Tip:</strong> Add the lime juice at the end, off the heat. This keeps its fresh, tangy flavor intact. If you prefer a creamier soup, you can add a little evaporated milk or coconut milk, though the traditional clear version doesn't include it.
+                        </p>
+                    </div>
+                </div>
+
+                <article class="tarjeta-receta" data-sabor="picante">
+                    <img src="images/som-tam-tarjeta-recetas-3.jpg" alt="Som Tam, green papaya salad">
+                    <div class="info-receta">
+                        <h2>ส้มตำ</h2>
+                        <p class="nombre-plato">SOM TAM</p>
+                        <p class="nivel-picante" aria-label="Spice level: 4 of 5">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                        </p>
+                        <a href="#modal-som-tam" aria-label="See full recipe for Som Tam">→</a>
+                    </div>
+                </article>
+
+                <div class="modal" id="modal-som-tam">
+                    <div class="modal-contenido">
+                        <a href="#" class="cerrar-modal" aria-label="Close recipe">×</a>
+                        <h2>Som Tam</h2>
+                        <img src="images/som-tam-tarjeta-recetas-3.jpg" alt="Som Tam, green papaya salad">
+                        <p class="info-tiempo">Serves 2 · Approx. time: 20 minutes</p>
+
+                        <h3>Ingredients</h3>
+                        <ul>
+                            <li>1 small green papaya, shredded into thin strips</li>
+                            <li>8 cherry tomatoes, halved</li>
+                            <li>50 g green beans, cut into pieces</li>
+                            <li>2 garlic cloves</li>
+                            <li>2–4 red chilies, to taste</li>
+                            <li>2 tbsp roasted peanuts</li>
+                            <li>1 tbsp dried shrimp, optional</li>
+                            <li>2 tbsp lime juice</li>
+                            <li>1½ tbsp fish sauce</li>
+                            <li>1 tbsp palm sugar or brown sugar</li>
+                        </ul>
+
+                        <h3>Instructions</h3>
+                        <ol>
+                            <li><strong>Prepare the papaya.</strong> Peel the green papaya, remove the seeds, and shred it into thin strips. Wash and cut the remaining vegetables.</li>
+                            <li><strong>Pound the ingredients.</strong> In a mortar, crush the garlic and chilies. Add the green beans and tomatoes, pressing gently.</li>
+                            <li><strong>Add the dressing.</strong> Add the lime juice, fish sauce, and sugar. Mix until combined.</li>
+                            <li><strong>Serve.</strong> Add the shredded papaya and peanuts. Toss gently and serve immediately.</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <article class="tarjeta-receta" data-sabor="picante">
+                    <img src="images/kaeng-khiao wan-tarjeta-recetas-4.jpg" alt="Kaeng Khiao Wan, Thai green curry">
+                    <div class="info-receta">
+                        <h2>แกงเขียวหวาน</h2>
+                        <p class="nombre-plato">KAENG KHIAO WAN</p>
+                        <p class="nivel-picante" aria-label="Spice level: 3 of 5">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                        </p>
+                        <a href="#modal-kaeng-khiao-wan" aria-label="See full recipe for Kaeng Khiao Wan">→</a>
+                    </div>
+                </article>
+
+                <div class="modal" id="modal-kaeng-khiao-wan">
+                    <div class="modal-contenido">
+                        <a href="#" class="cerrar-modal" aria-label="Close recipe">×</a>
+                        <h2>Kaeng Khiao Wan (Thai Green Curry)</h2>
+                        <img src="images/kaeng-khiao wan-tarjeta-recetas-4.jpg" alt="Kaeng Khiao Wan, Thai green curry">
+                        <p class="info-tiempo">Serves 2 · Approx. time: 35 minutes</p>
+
+                        <h3>Ingredients</h3>
+                        <ul>
+                            <li>250 g chicken breast, chopped, or tofu</li>
+                            <li>2 tbsp green curry paste</li>
+                            <li>400 ml coconut milk</li>
+                            <li>1 Thai eggplant or 1 small eggplant</li>
+                            <li>1 cup chicken stock or water</li>
+                            <li>1 tbsp fish sauce</li>
+                            <li>1 tsp palm sugar or brown sugar</li>
+                            <li>4 kaffir lime leaves</li>
+                            <li>1 lemongrass stalk, optional</li>
+                            <li>1 handful Thai basil</li>
+                            <li>1 green chili, optional</li>
+                            <li>Vegetable oil, if needed</li>
+                        </ul>
+
+                        <h3>Instructions</h3>
+                        <ol>
+                            <li><strong>Cook the paste.</strong> In a pot, heat a little coconut milk. Add the green curry paste and stir for 2–3 minutes.</li>
+                            <li><strong>Cook the chicken.</strong> Add the chicken and stir to coat it with the paste. Add the remaining coconut milk and stock.</li>
+                            <li><strong>Add the vegetables.</strong> Add the eggplant and kaffir lime leaves. Cook for 10–15 minutes, until the chicken is fully cooked.</li>
+                            <li><strong>Adjust and serve.</strong> Add the fish sauce, sugar, and Thai basil. Cook one more minute and serve with jasmine rice.</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <article class="tarjeta-receta" data-sabor="mixto">
+                    <img src="images/massaman-curry-tarjeta-receta-6.jpg" alt="dish - Massaman curry">
+                    <div class="info-receta">
+                        <h2>แกงมัสมั่น</h2>
+                        <p class="nombre-plato">MASSAMAN CURRY</p>
+                        <p class="nivel-picante" aria-label="Spice level: 2 of 5">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                        </p>
+                        <a href="#modal-massaman-curry" aria-label="See full recipe for Massaman Curry">→</a>
+                    </div>
+                </article>
+
+                <div class="modal" id="modal-massaman-curry">
+                    <div class="modal-contenido">
+                        <a href="#" class="cerrar-modal" aria-label="Close recipe">×</a>
+                        <h2>Massaman Curry</h2>
+                        <img src="images/massaman-curry-tarjeta-receta-6.jpg" alt="Massaman Curry">
+                        <p class="info-tiempo">Serves 2 · Approx. time: 1 hour 15 minutes</p>
+
+                        <h3>Ingredients</h3>
+                        <ul>
+                            <li>300 g beef or chicken, chopped</li>
+                            <li>2 tbsp massaman curry paste</li>
+                            <li>400 ml coconut milk</li>
+                            <li>2 medium potatoes, cubed</li>
+                            <li>1 onion, chopped</li>
+                            <li>2 tbsp roasted peanuts</li>
+                            <li>1 cup beef stock or water</li>
+                            <li>1 tbsp fish sauce</li>
+                            <li>1 tbsp tamarind paste</li>
+                            <li>1 tbsp palm sugar or brown sugar</li>
+                            <li>1 small cinnamon stick</li>
+                            <li>2 cardamom pods, optional</li>
+                            <li>1 bay leaf, optional</li>
+                        </ul>
+
+                        <h3>Instructions</h3>
+                        <ol>
+                            <li><strong>Fry the paste.</strong> Heat part of the coconut milk in a pot. Add the massaman curry paste and cook for 2–3 minutes.</li>
+                            <li><strong>Add the meat.</strong> Add the meat and stir to coat with the paste. Add the remaining coconut milk and stock.</li>
+                            <li><strong>Simmer.</strong> Add the cinnamon, cardamom, potatoes, and onion. Cook until the meat is tender and the potatoes are soft. Beef may need extra time.</li>
+                            <li><strong>Finish it off.</strong> Add the tamarind, fish sauce, sugar, and peanuts. Stir and serve hot with rice.</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <article class="tarjeta-receta" data-sabor="mixto">
+                    <img src="images/khao-soi-tarjeta-recetas-6.jpg" alt="Khao Soi, curry noodle soup">
+                    <div class="info-receta">
+                        <h2>ข้าวซอย</h2>
+                        <p class="nombre-plato">KHAO SOI</p>
+                        <p class="nivel-picante" aria-label="Spice level: 2 of 5">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                        </p>
+                        <a href="#modal-khao-soi" aria-label="See full recipe for Khao Soi">→</a>
+                    </div>
+                </article>
+
+                <div class="modal" id="modal-khao-soi">
+                    <div class="modal-contenido">
+                        <a href="#" class="cerrar-modal" aria-label="Close recipe">×</a>
+                        <h2>Khao Soi</h2>
+                        <img src="images/khao-soi-tarjeta-recetas-6.jpg" alt="Khao Soi, curry noodle soup">
+                        <p class="info-tiempo">Serves 2 · Approx. time: 40 minutes</p>
+
+                        <h3>Ingredients</h3>
+                        <ul>
+                            <li>200 g chicken, chopped</li>
+                            <li>200 g egg noodles</li>
+                            <li>2 tbsp red curry paste</li>
+                            <li>1 tsp curry powder</li>
+                            <li>400 ml coconut milk</li>
+                            <li>250 ml chicken stock</li>
+                            <li>1 tbsp fish sauce</li>
+                            <li>1 tsp sugar</li>
+                            <li>1 lime</li>
+                            <li>2 tbsp chopped red onion</li>
+                            <li>2 tbsp cilantro</li>
+                            <li>Pickled mustard greens, optional</li>
+                            <li>Vegetable oil, for frying some noodles</li>
+                        </ul>
+
+                        <h3>Instructions</h3>
+                        <ol>
+                            <li><strong>Make the broth.</strong> Heat a little coconut milk and add the red curry paste and curry powder. Stir until fragrant.</li>
+                            <li><strong>Cook the chicken.</strong> Add the chicken, the remaining coconut milk, and the stock. Cook for 15–20 minutes, until the chicken is done.</li>
+                            <li><strong>Cook the noodles.</strong> Boil part of the noodles according to the package instructions. Fry a small extra portion in hot oil until crispy.</li>
+                            <li><strong>Serve.</strong> Add the boiled noodles to a bowl, pour the chicken broth over them, and top with crispy noodles, onion, cilantro, and lime.</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <article class="tarjeta-receta" data-sabor="picante">
+                    <img src="images/pad-kra-pao-tarjeta-recetas-7.jpg" alt="Pad Kra Pao, stir-fry with holy basil">
+                    <div class="info-receta">
+                        <h2>ผัดกะเพรา</h2>
+                        <p class="nombre-plato">PAD KRA PAO</p>
+                        <p class="nivel-picante" aria-label="Spice level: 3 of 5">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                        </p>
+                        <a href="#modal-pad-kra-pao" aria-label="See full recipe for Pad Kra Pao">→</a>
+                    </div>
+                </article>
+
+                <div class="modal" id="modal-pad-kra-pao">
+                    <div class="modal-contenido">
+                        <a href="#" class="cerrar-modal" aria-label="Close recipe">×</a>
+                        <h2>Pad Kra Pao</h2>
+                        <img src="images/pad-kra-pao-tarjeta-recetas-7.jpg" alt="Pad Kra Pao, stir-fry with holy basil">
+                        <p class="info-tiempo">Serves 2 · Approx. time: 20 minutes</p>
+
+                        <h3>Ingredients</h3>
+                        <ul>
+                            <li>250 g ground pork, chicken, or beef</li>
+                            <li>3 garlic cloves</li>
+                            <li>2–4 red chilies</li>
+                            <li>1 cup Thai holy basil</li>
+                            <li>2 tbsp fish sauce</li>
+                            <li>1 tbsp soy sauce</li>
+                            <li>1 tsp oyster sauce, optional</li>
+                            <li>1 tsp sugar</li>
+                            <li>2 eggs</li>
+                            <li>2 servings steamed white rice</li>
+                            <li>Vegetable oil</li>
+                        </ul>
+
+                        <h3>Instructions</h3>
+                        <ol>
+                            <li><strong>Crush the garlic and chili.</strong> Crush or finely chop the garlic and chilies.</li>
+                            <li><strong>Cook the meat.</strong> Heat oil in a pan, add the garlic and chili. Add the ground meat and cook until well done.</li>
+                            <li><strong>Add the sauces and basil.</strong> Add the fish sauce, soy sauce, oyster sauce, and sugar. Stir in the basil and cook for 1–2 minutes.</li>
+                            <li><strong>Serve.</strong> Fry the eggs and serve the meat over steamed rice topped with an egg.</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <article class="tarjeta-receta" data-sabor="picante">
+                    <img src="images/gaeng-tai-pla-tarjeta-recetas-8.jpg" alt="Gaeng Tai Pla, fermented fish curry">
+                    <div class="info-receta">
+                        <h2>แกงไตปลา</h2>
+                        <p class="nombre-plato">GAENG TAI PLA</p>
+                        <p class="nivel-picante" aria-label="Spice level: 5 of 5">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                        </p>
+                        <a href="#modal-gaeng-tai-pla" aria-label="See full recipe for Gaeng Tai Pla">→</a>
+                    </div>
+                </article>
+
+                <div class="modal" id="modal-gaeng-tai-pla">
+                    <div class="modal-contenido">
+                        <a href="#" class="cerrar-modal" aria-label="Close recipe">×</a>
+                        <h2>Gaeng Tai Pla</h2>
+                        <img src="images/gaeng-tai-pla-tarjeta-recetas-8.jpg" alt="Gaeng Tai Pla, fermented fish curry">
+                        <p class="info-tiempo">Serves 2 · Approx. time: 40 minutes</p>
+
+                        <h3>Ingredients</h3>
+                        <ul>
+                            <li>250 g firm fish, such as mackerel</li>
+                            <li>1–2 tbsp tai pla curry paste</li>
+                            <li>1 tbsp fermented fish paste (tai pla)</li>
+                            <li>500 ml water or fish stock</li>
+                            <li>1 small eggplant, chopped</li>
+                            <li>100 g bamboo shoots</li>
+                            <li>100 g green beans</li>
+                            <li>2 kaffir lime leaves</li>
+                            <li>1 lemongrass stalk</li>
+                            <li>2–4 red chilies, to taste</li>
+                            <li>1 tsp sugar, optional</li>
+                            <li>Steamed white rice, to serve</li>
+                        </ul>
+
+                        <h3>Instructions</h3>
+                        <ol>
+                            <li><strong>Make the broth.</strong> Boil the water or fish stock with the lemongrass and kaffir lime leaves for a few minutes.</li>
+                            <li><strong>Add the curry.</strong> Add the curry paste and fermented fish paste. Stir until dissolved and let simmer gently.</li>
+                            <li><strong>Cook the vegetables.</strong> Add the eggplant, bamboo shoots, and green beans. Cook for 10–15 minutes.</li>
+                            <li><strong>Add the fish and serve.</strong> Add the chopped fish and cook until fully done. Adjust the seasoning and serve with steamed rice.</li>
+                        </ol>
+
+                        <p class="nota-receta">
+                            <strong>Note:</strong> Tai pla has a very intense, salty flavor. If you can't find it, you can make an adapted version with red curry paste and a bit of shrimp paste, though it won't be the traditional flavor.
+                        </p>
+                    </div>
+                </div>
+
+                <article class="tarjeta-receta" data-sabor="salado">
+                    <img src="images/pad-pak-bung-fai-daeng-tarjeta-recetas-9.jpg" alt="Pad Pak Bung Fai Daeng, stir-fried water spinach">
+                    <div class="info-receta">
+                        <h2>ผัดผักบุ้งไฟแดง</h2>
+                        <p class="nombre-plato">PAD PAK BUNG FAI DAENG</p>
+                        <p class="nivel-picante" aria-label="Spice level: 1 of 5">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                        </p>
+                        <a href="#modal-pad-pak-bung-fai-daeng" aria-label="See full recipe for Pad Pak Bung Fai Daeng">→</a>
+                    </div>
+                </article>
+
+                <div class="modal" id="modal-pad-pak-bung-fai-daeng">
+                    <div class="modal-contenido">
+                        <a href="#" class="cerrar-modal" aria-label="Close recipe">×</a>
+                        <h2>Pad Pak Bung Fai Daeng</h2>
+                        <img src="images/pad-pak-bung-fai-daeng-tarjeta-recetas-9.jpg" alt="Pad Pak Bung Fai Daeng, stir-fried water spinach">
+                        <p class="info-tiempo">Serves 2 · Approx. time: 15 minutes</p>
+
+                        <h3>Ingredients</h3>
+                        <ul>
+                            <li>300 g water spinach (morning glory / kangkung)</li>
+                            <li>4 garlic cloves</li>
+                            <li>2–3 red chilies</li>
+                            <li>1 tbsp oyster sauce</li>
+                            <li>1 tbsp fish sauce</li>
+                            <li>1 tsp sugar</li>
+                            <li>2 tbsp water</li>
+                            <li>1–2 tbsp vegetable oil</li>
+                        </ul>
+
+                        <h3>Instructions</h3>
+                        <ol>
+                            <li><strong>Prepare the water spinach.</strong> Wash the water spinach and cut the stems into 5–7 cm pieces.</li>
+                            <li><strong>Heat the wok.</strong> Heat the oil over high heat. Add the garlic and chilies, and stir-fry for a few seconds.</li>
+                            <li><strong>Stir-fry the spinach.</strong> Add the water spinach, oyster sauce, fish sauce, sugar, and water. Stir-fry for 1–2 minutes until wilted.</li>
+                            <li><strong>Serve.</strong> Remove from heat and serve immediately as a side to rice or other Thai dishes.</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <article class="tarjeta-receta" data-sabor="mixto">
+                    <img src="images/panang-curry-tarjeta-recetas-10.jpg" alt="Kaeng Phanaeng, Panang curry">
+                    <div class="info-receta">
+                        <h2>แกงแพนง</h2>
+                        <p class="nombre-plato">KAENG PHANAENG</p>
+                        <p class="nivel-picante" aria-label="Spice level: 2 of 5">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                        </p>
+                        <a href="#modal-kaeng-phanaeng" aria-label="See full recipe for Kaeng Phanaeng">→</a>
+                    </div>
+                </article>
+
+                <div class="modal" id="modal-kaeng-phanaeng">
+                    <div class="modal-contenido">
+                        <a href="#" class="cerrar-modal" aria-label="Close recipe">×</a>
+                        <h2>Kaeng Phanaeng (Panang Curry)</h2>
+                        <img src="images/panang-curry-tarjeta-recetas-10.jpg" alt="Kaeng Phanaeng, Panang curry">
+                        <p>A thick, creamy Thai curry made with panang curry paste, coconut milk, and meat. It has a slightly sweet, aromatic flavor and is less soupy than other curries.</p>
+                        <p class="info-tiempo">Serves 2 · Approx. time: 30 minutes</p>
+
+                        <h3>Ingredients</h3>
+                        <ul>
+                            <li>250 g chicken or beef, sliced</li>
+                            <li>2 tbsp panang curry paste</li>
+                            <li>400 ml coconut milk</li>
+                            <li>3 kaffir lime leaves, finely sliced</li>
+                            <li>1 tbsp fish sauce</li>
+                            <li>1 tbsp palm sugar or brown sugar</li>
+                            <li>1 tbsp ground roasted peanuts</li>
+                            <li>1 red chili, sliced, optional</li>
+                            <li>1 tbsp vegetable oil, if needed</li>
+                            <li>Jasmine rice, to serve</li>
+                        </ul>
+
+                        <h3>Instructions</h3>
+                        <ol>
+                            <li><strong>Fry the paste.</strong> Heat a little coconut milk in a pan. Add the panang curry paste and stir until fragrant.</li>
+                            <li><strong>Cook the meat.</strong> Add the chicken or beef and stir to coat with the paste. Add the remaining coconut milk.</li>
+                            <li><strong>Thicken and season.</strong> Add the ground peanuts, fish sauce, sugar, and kaffir lime leaves. Cook over medium heat until the sauce thickens and the meat is done.</li>
+                            <li><strong>Serve.</strong> Garnish with sliced red chili and kaffir lime leaves. Serve with jasmine rice.</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <article class="tarjeta-receta" data-sabor="dulce">
+                    <img src="images/mango_sticky_rice_tarjeta_recetas.webp" alt="Mango Sticky Rice, glutinous rice with mango and coconut milk">
+                    <div class="info-receta">
+                        <h2>ข้าวเหนียวมะม่วง</h2>
+                        <p class="nombre-plato">MANGO STICKY RICE</p>
+                        <p class="nivel-picante" aria-label="Spice level: 0 of 5">
+                            <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                        </p>
+                        <a href="#modal-mango-sticky-rice" aria-label="View full recipe for Mango Sticky Rice">→</a>
+                    </div>
+                </article>
+
+                <div class="modal" id="modal-mango-sticky-rice">
+                    <div class="modal-contenido">
+                        <a href="#" class="cerrar-modal" aria-label="Close recipe">×</a>
+                        <h2>Mango Sticky Rice</h2>
+                        <img src="images/mango_sticky_rice_tarjeta_recetas.webp" alt="Mango Sticky Rice, glutinous rice with mango and coconut milk">
+                        <p class="info-tiempo">Serves 2 · Approx. time: 40 minutes, plus 3 hours to soak the rice</p>
+
+                        <h3>Ingredients</h3>
+                        <ul>
+                            <li>1 cup (200 g) glutinous (sticky) rice</li>
+                            <li>1 cup (240 ml) thick coconut milk</li>
+                            <li>3 tablespoons sugar</li>
+                            <li>½ teaspoon salt</li>
+                            <li>2 ripe mangoes</li>
+                            <li>1 tablespoon toasted sesame seeds, optional</li>
+                            <li>1 teaspoon cornstarch, to thicken the sauce (optional)</li>
+                        </ul>
+
+                        <h3>Instructions</h3>
+                        <ol>
+                            <li><strong>Soak the rice.</strong> Rinse the glutinous rice and leave it in cold water for at least 3 hours. Drain well.</li>
+                            <li><strong>Steam the rice.</strong> Place it in a steamer over a damp cloth and steam for 20 to 25 minutes, until tender and shiny.</li>
+                            <li><strong>Prepare the coconut milk.</strong> Heat the coconut milk with the sugar and salt, stirring until dissolved. Do not let it boil.</li>
+                            <li><strong>Mix with the rice.</strong> Pour two-thirds of the coconut milk over the hot rice, stir, and cover for 20 minutes so it absorbs the liquid.</li>
+                            <li><strong>Make the sauce.</strong> Add a pinch of salt and the cornstarch dissolved in a little water to the remaining coconut milk. Heat until slightly thickened.</li>
+                            <li><strong>Serve.</strong> Peel and slice the mangoes. Serve the rice with the mango slices, the sauce on top, and the sesame seeds.</li>
+                        </ol>
+
+                        <p class="nota-receta">
+                            <strong>Tip:</strong> Use very ripe, sweet mangoes. The rice is best warm rather than cold, so prepare it shortly before serving.
+                        </p>
+                    </div>
+                </div>
+
+            </section>
+        </main>
+    </div>
+
+    <script src="recetas.js"></script>
+
+</body>
+</html>

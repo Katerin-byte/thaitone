@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recetas | Gastronomia Tailandesa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Koulen&family=Albert+Sans:wght@400;600;700&family=Noto+Sans+Thai+Looped:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="contenedor-subpagina-recetas">
+        <header class="cabecera-subpagina-recetas">
+            <nav>
+                <a href="index.html" aria-label="Volver al inicio">
+                    <img src="icons/icono-atras.svg" alt="">
+                </a>
+            </nav>
+            <h1>RECETAS</h1>
+            <p class="subtitulo-thai">สูตรอาหาร</p>
+            <div class="selector-idioma">
+                <ul>
+                    <li><a href="index-subpagina-recetas.html" class="idioma-activo">ES</a></li>
+                    <li><a href="index-subpagina-recetas-en.html">EN</a></li>
+                </ul>
+            </div>
+        </header>
+
+        <main>
+            <section class="filtros-sabor">
+                 <button type="button" class="filtro activo" data-filtro="picante">
+                    <img src="icons/icono-picante.png" alt="">
+                    PICANTE
+            </button>
+                <button type="button" class="filtro" data-filtro="salado">
+                    <img src="icons/icono-salado.png" alt="">
+                    SALADO
+                </button>
+                <button type="button" class="filtro" data-filtro="dulce">
+                    <img src="icons/icono-dulce.png" alt="">
+                    DULCE
+                </button>
+                <button type="button" class="filtro" data-filtro="mixto">
+                    <img src="icons/icono-sabores-mixtos.png" alt="">
+                    MIXTO
+                </button>
+            </section>
+
+            <section class="galeria-recetas">
+                <article class="tarjeta-receta" data-sabor="mixto">
+                    <img src="images/pad-thai-tarjeta-recetas-1.jpg" alt="Pad Thai, fideos salteados con camarones y limón">
+                    <div class="info-receta">
+                        <h2>ผัดไทย</h2>
+                        <p class="nombre-plato">PAD THAI</p>
+                        <p class="nivel-picante" aria-label="Nivel de picante: 1 de 5">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                        </p>
+                        <a href="#modal-pad-thai" aria-label="Ver receta completa de Pad Thai">→</a>
+                    </div>
+                </article>
+
+                <div class="modal" id="modal-pad-thai">
+                    <div class="modal-contenido">
+                        <a href="#" class="cerrar-modal" aria-label="Cerrar receta">×</a>
+                        <h2>Pad Thai</h2>
+                        <img src="images/pad-thai-tarjeta-recetas-1.jpg" alt="Pad Thai, fideos salteados con camarones y limón">
+                        <h3>Ingredientes</h3>
+                        <ul>
+                            <li>Fideos de arroz: 200 g</li>
+                            <li>Camarones, pollo o tofu: 200 g de proteína, al gusto</li>
+                            <li>Huevos: 2 unidades</li>
+                            <li>Brotes de soya: 1 taza</li>
+                            <li>Ajo: 2 dientes picados</li>
+                            <li>Cebolla larga: 2 tallos picados</li>
+                            <li>Maní tostado: ¼ de taza, triturado</li>
+                            <li>Limón: 1 o 2 unidades</li>
+                        </ul>
+
+                        <h3>Ingredientes para la salsa</h3>
+                        <ul>
+                            <li>3 cucharadas de salsa de pescado (nam pla)</li>
+                            <li>2 cucharadas de pasta de tamarindo</li>
+                            <li>2 cucharadas de azúcar de palma o azúcar morena</li>
+                            <li>1 cucharada de salsa de soya, opcional</li>
+                            <li>Ají o chile al gusto</li>
+                        </ul>
+
+                        <p class="nota-receta">
+                            <strong>Nota:</strong> La salsa de pescado y el tamarindo son los ingredientes que aportan gran parte del sabor tradicional del Pad Thai. Si no consigues tamarindo, puedes usar una pequeña cantidad de jugo de limón y ajustar el azúcar, aunque el sabor será diferente.
+                        </p>
+
+                        <h3>Preparación</h3>
+                        <ol>
+                            <li><strong>Hidratar los fideos.</strong> Pon los fideos de arroz en agua tibia durante 20 a 30 minutos, o hasta que estén flexibles pero todavía firmes. Escúrrelos bien.</li>
+                            <li><strong>Preparar la salsa.</strong> Mezcla la salsa de pescado, el tamarindo y el azúcar. Revuelve hasta integrar. Prueba y ajusta el sabor: debe ser agridulce, salado y ligeramente ácido.</li>
+                            <li><strong>Saltear la proteína.</strong> Calienta un wok o sartén grande con un poco de aceite. Sofríe el ajo y añade los camarones, pollo o tofu. Cocina hasta que estén listos y retíralos momentáneamente.</li>
+                            <li><strong>Cocinar los fideos y el huevo.</strong> En la misma sartén, añade los fideos hidratados y la salsa. Saltea hasta que absorban el sabor. Aparta los fideos hacia un lado, agrega los huevos batidos y revuelve hasta que cuajen.</li>
+                            <li><strong>Incorporar los acompañamientos.</strong> Devuelve la proteína a la sartén. Añade los brotes de soya y la cebolla larga. Saltea durante 1 o 2 minutos, procurando que los brotes conserven algo de textura.</li>
+                            <li><strong>Servir.</strong> Sirve inmediatamente con maní triturado, gajos de limón y, si deseas, un poco de chile. Exprime el limón justo antes de comer.</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <article class="tarjeta-receta" data-sabor="picante">
+                    <img src="images/tom-yum-goong-tarjeta-recetas-2.jpg" alt="Tom Yum Goong, sopa picante de camarones">
+                    <div class="info-receta">
+                        <h2>ต้มยำกุ้ง</h2>
+                        <p class="nombre-plato">TOM YUM GOONG</p>
+                        <p class="nivel-picante" aria-label="Nivel de picante: 4 de 5">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                        </p>
+                        <a href="#modal-tom-yum-goong" aria-label="Ver receta completa de Tom Yum Goong">→</a>
+                    </div>
+                </article>
+
+                <div class="modal" id="modal-tom-yum-goong">
+                    <div class="modal-contenido">
+                        <a href="#" class="cerrar-modal" aria-label="Cerrar receta">×</a>
+                        <h2>Tom Yum Goong</h2>
+                        <img src="images/tom-yum-goong-tarjeta-recetas-2.jpg" alt="Tom Yum Goong, sopa picante de camarones">
+                        <p class="info-tiempo">Para 2 personas · Tiempo aproximado: 30 minutos</p>
+
+                        <h3>Ingredientes</h3>
+                        <ul>
+                            <li>Camarones (Goong): 250–300 g, limpios</li>
+                            <li>Limoncillo o limoncillo tailandés: 2 tallos, aplastados y cortados</li>
+                            <li>Galanga: 5–6 rodajas</li>
+                            <li>Hojas de lima kaffir: 4–5 hojas, rasgadas</li>
+                            <li>Champiñones o setas: 150 g, en trozos</li>
+                            <li>Chiles rojos: 2–4, al gusto</li>
+                            <li>Cilantro fresco: un puñado</li>
+                        </ul>
+
+                        <h3>Ingredientes para el caldo y el sabor</h3>
+                        <ul>
+                            <li>750 ml de agua o caldo de camarón</li>
+                            <li>2–3 cucharadas de jugo de limón</li>
+                            <li>1–2 cucharadas de salsa de pescado</li>
+                            <li>1 cucharadita de azúcar, opcional</li>
+                            <li>1 tomate pequeño, en trozos (opcional)</li>
+                            <li>1–2 cucharadas de pasta de chile tailandesa (nam prik pao), opcional para una versión más intensa y ligeramente dulce</li>
+                        </ul>
+
+                        <h3>Preparación</h3>
+                        <ol>
+                            <li><strong>Preparar las hierbas.</strong> Lava y corta el limoncillo, la galanga y los chiles. Aplasta ligeramente el limoncillo para liberar su aroma y rasga las hojas de lima kaffir.</li>
+                            <li><strong>Preparar el caldo aromático.</strong> Hierve el agua o caldo de camarón. Añade el limoncillo, la galanga, las hojas de lima kaffir y los chiles. Cocina durante 5–8 minutos para que el caldo absorba los aromas.</li>
+                            <li><strong>Agregar los vegetales.</strong> Incorpora los champiñones y el tomate, si lo utilizas. Cocina durante 3–4 minutos hasta que estén tiernos.</li>
+                            <li><strong>Cocinar los camarones.</strong> Agrega los camarones y cocina entre 2 y 4 minutos, dependiendo de su tamaño, hasta que estén rosados y completamente cocidos.</li>
+                            <li><strong>Ajustar el sabor.</strong> Apaga el fuego y añade el jugo de limón y la salsa de pescado. Si deseas, incorpora la pasta de chile y un poco de azúcar. Prueba y ajusta hasta conseguir el equilibrio entre ácido, picante y salado.</li>
+                            <li><strong>Servir.</strong> Sirve caliente en un tazón y decora con cilantro fresco. Puedes acompañar la sopa con arroz blanco.</li>
+                        </ol>
+
+                        <p class="nota-receta">
+                            <strong>Consejo:</strong> Agrega el jugo de limón al final, con el fuego apagado. Así conservará mejor su sabor fresco y ácido. Si prefieres una sopa cremosa, puedes añadir un poco de leche evaporada o leche de coco, aunque la versión tradicional clara no la lleva.
+                        </p>
+                    </div>
+                </div>
+
+                <article class="tarjeta-receta" data-sabor="picante">
+                    <img src="images/som-tam-tarjeta-recetas-3.jpg" alt="Som Tam, ensalada de papaya verde">
+                    <div class="info-receta">
+                        <h2>ส้มตำ</h2>
+                        <p class="nombre-plato">SOM TAM</p>
+                        <p class="nivel-picante" aria-label="Nivel de picante: 4 de 5">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                        </p>
+                        <a href="#modal-som-tam" aria-label="Ver receta completa de Som Tam">→</a>
+                    </div>
+                </article>
+
+                <div class="modal" id="modal-som-tam">
+                    <div class="modal-contenido">
+                        <a href="#" class="cerrar-modal" aria-label="Cerrar receta">×</a>
+                        <h2>Som Tam</h2>
+                        <img src="images/som-tam-tarjeta-recetas-3.jpg" alt="Som Tam, ensalada de papaya verde">
+                        <p class="info-tiempo">Para 2 personas · Tiempo aproximado: 20 minutos</p>
+
+                        <h3>Ingredientes</h3>
+                        <ul>
+                            <li>1 papaya verde pequeña, rallada en tiras finas</li>
+                            <li>8 tomates cherry, cortados por la mitad</li>
+                            <li>50 g de judías verdes, cortadas</li>
+                            <li>2 dientes de ajo</li>
+                            <li>2–4 chiles rojos, al gusto</li>
+                            <li>2 cucharadas de maní tostado</li>
+                            <li>1 cucharada de camarones secos, opcional</li>
+                            <li>2 cucharadas de jugo de limón</li>
+                            <li>1½ cucharadas de salsa de pescado</li>
+                            <li>1 cucharada de azúcar de palma o azúcar morena</li>
+                        </ul>
+
+                        <h3>Preparación</h3>
+                        <ol>
+                            <li><strong>Preparar la papaya.</strong> Pela la papaya verde, retira las semillas y rállala en tiras delgadas. Lava y corta los demás vegetales.</li>
+                            <li><strong>Machacar los ingredientes.</strong> En un mortero, tritura el ajo y los chiles. Agrega las judías verdes y los tomates, presionando suavemente.</li>
+                            <li><strong>Incorporar la salsa.</strong> Añade el jugo de limón, la salsa de pescado y el azúcar. Mezcla hasta integrar.</li>
+                            <li><strong>Servir.</strong> Incorpora la papaya rallada y el maní. Mezcla suavemente y sirve inmediatamente.</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <article class="tarjeta-receta" data-sabor="picante">
+                    <img src="images/kaeng-khiao wan-tarjeta-recetas-4.jpg" alt="Kaeng Khiao Wan, curry verde tailandés">
+                    <div class="info-receta">
+                        <h2>แกงเขียวหวาน</h2>
+                        <p class="nombre-plato">KAENG KHIAO WAN</p>
+                        <p class="nivel-picante" aria-label="Nivel de picante: 3 de 5">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                        </p>
+                        <a href="#modal-kaeng-khiao-wan" aria-label="Ver receta completa de Kaeng Khiao Wan">→</a>
+                    </div>
+                </article>
+
+                <div class="modal" id="modal-kaeng-khiao-wan">
+                    <div class="modal-contenido">
+                        <a href="#" class="cerrar-modal" aria-label="Cerrar receta">×</a>
+                        <h2>Kaeng Khiao Wan (Curry verde tailandés)</h2>
+                        <img src="images/kaeng-khiao wan-tarjeta-recetas-4.jpg" alt="Kaeng Khiao Wan, curry verde tailandés">
+                        <p class="info-tiempo">Para 2 personas · Tiempo aproximado: 35 minutos</p>
+
+                        <h3>Ingredientes</h3>
+                        <ul>
+                            <li>250 g de pechuga de pollo en trozos o tofu</li>
+                            <li>2 cucharadas de pasta de curry verde</li>
+                            <li>400 ml de leche de coco</li>
+                            <li>1 berenjena tailandesa o 1 berenjena pequeña</li>
+                            <li>1 taza de caldo de pollo o agua</li>
+                            <li>1 cucharada de salsa de pescado</li>
+                            <li>1 cucharadita de azúcar de palma o azúcar morena</li>
+                            <li>4 hojas de lima kaffir</li>
+                            <li>1 tallo de limoncillo, opcional</li>
+                            <li>1 puñado de albahaca tailandesa</li>
+                            <li>1 chile verde, opcional</li>
+                            <li>Aceite vegetal, si es necesario</li>
+                        </ul>
+
+                        <h3>Preparación</h3>
+                        <ol>
+                            <li><strong>Calentar la pasta.</strong> En una olla, calienta un poco de leche de coco. Añade la pasta de curry verde y revuelve durante 2–3 minutos.</li>
+                            <li><strong>Cocinar el pollo.</strong> Incorpora el pollo y mezcla hasta cubrirlo con la pasta. Agrega el resto de la leche de coco y el caldo.</li>
+                            <li><strong>Agregar los vegetales.</strong> Añade la berenjena y las hojas de lima kaffir. Cocina durante 10–15 minutos, hasta que el pollo esté completamente cocido.</li>
+                            <li><strong>Ajustar y servir.</strong> Agrega la salsa de pescado, el azúcar y la albahaca tailandesa. Cocina un minuto más y sirve con arroz jazmín.</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <article class="tarjeta-receta" data-sabor="mixto">
+                    <img src="images/massaman-curry-tarjeta-receta-6.jpg" alt="plato massaman curry">
+                    <div class="info-receta">
+                        <h2>แกงมัสมั่น</h2>
+                        <p class="nombre-plato">MASSAMAN CURRY</p>
+                        <p class="nivel-picante" aria-label="Nivel de picante: 2 de 5">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                        </p>
+                        <a href="#modal-massaman-curry" aria-label="Ver receta completa de Massaman Curry">→</a>
+                    </div>
+                </article>
+
+                <div class="modal" id="modal-massaman-curry">
+                    <div class="modal-contenido">
+                        <a href="#" class="cerrar-modal" aria-label="Cerrar receta">×</a>
+                        <h2>Massaman Curry</h2>
+                        <img src="images/massaman-curry-tarjeta-receta-6.jpg" alt="Massaman Curry">
+                        <p class="info-tiempo">Para 2 personas · Tiempo aproximado: 1 hora y 15 minutos</p>
+
+                        <h3>Ingredientes</h3>
+                        <ul>
+                            <li>300 g de carne de res o pollo en trozos</li>
+                            <li>2 cucharadas de pasta de curry massaman</li>
+                            <li>400 ml de leche de coco</li>
+                            <li>2 papas medianas, en cubos</li>
+                            <li>1 cebolla, en trozos</li>
+                            <li>2 cucharadas de maní tostado</li>
+                            <li>1 taza de caldo de res o agua</li>
+                            <li>1 cucharada de salsa de pescado</li>
+                            <li>1 cucharada de pasta de tamarindo</li>
+                            <li>1 cucharada de azúcar de palma o azúcar morena</li>
+                            <li>1 rama pequeña de canela</li>
+                            <li>2 vainas de cardamomo, opcional</li>
+                            <li>1 hoja de laurel, opcional</li>
+                        </ul>
+
+                        <h3>Preparación</h3>
+                        <ol>
+                            <li><strong>Sofreír la pasta.</strong> Calienta una parte de la leche de coco en una olla. Agrega la pasta de curry massaman y cocina durante 2–3 minutos.</li>
+                            <li><strong>Añadir la carne.</strong> Incorpora la carne y mezcla con la pasta. Agrega el resto de la leche de coco y el caldo.</li>
+                            <li><strong>Cocinar a fuego lento.</strong> Añade la canela, el cardamomo, las papas y la cebolla. Cocina hasta que la carne esté tierna y las papas suaves. La res puede necesitar más tiempo.</li>
+                            <li><strong>Dar el toque final.</strong> Agrega el tamarindo, la salsa de pescado, el azúcar y el maní. Revuelve y sirve caliente con arroz.</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <article class="tarjeta-receta" data-sabor="mixto">
+                    <img src="images/khao-soi-tarjeta-recetas-6.jpg" alt="Khao Soi, sopa de fideos al curry">
+                    <div class="info-receta">
+                        <h2>ข้าวซอย</h2>
+                        <p class="nombre-plato">KHAO SOI</p>
+                        <p class="nivel-picante" aria-label="Nivel de picante: 2 de 5">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                        </p>
+                        <a href="#modal-khao-soi" aria-label="Ver receta completa de Khao Soi">→</a>
+                    </div>
+                </article>
+
+                <div class="modal" id="modal-khao-soi">
+                    <div class="modal-contenido">
+                        <a href="#" class="cerrar-modal" aria-label="Cerrar receta">×</a>
+                        <h2>Khao Soi</h2>
+                        <img src="images/khao-soi-tarjeta-recetas-6.jpg" alt="Khao Soi, sopa de fideos al curry">
+                        <p class="info-tiempo">Para 2 personas · Tiempo aproximado: 40 minutos</p>
+
+                        <h3>Ingredientes</h3>
+                        <ul>
+                            <li>200 g de pollo en trozos</li>
+                            <li>200 g de fideos de huevo</li>
+                            <li>2 cucharadas de pasta de curry rojo</li>
+                            <li>1 cucharadita de curry en polvo</li>
+                            <li>400 ml de leche de coco</li>
+                            <li>250 ml de caldo de pollo</li>
+                            <li>1 cucharada de salsa de pescado</li>
+                            <li>1 cucharadita de azúcar</li>
+                            <li>1 limón</li>
+                            <li>2 cucharadas de cebolla morada picada</li>
+                            <li>2 cucharadas de cilantro</li>
+                            <li>Mostaza encurtida, opcional</li>
+                            <li>Aceite vegetal para freír algunos fideos</li>
+                        </ul>
+
+                        <h3>Preparación</h3>
+                        <ol>
+                            <li><strong>Preparar el caldo.</strong> Calienta un poco de leche de coco y añade la pasta de curry rojo y el curry en polvo. Revuelve hasta que desprenda aroma.</li>
+                            <li><strong>Cocinar el pollo.</strong> Añade el pollo, el resto de la leche de coco y el caldo. Cocina durante 15–20 minutos, hasta que el pollo esté listo.</li>
+                            <li><strong>Cocinar los fideos.</strong> Hierve una parte de los fideos según las instrucciones del paquete. Fríe otra pequeña porción en aceite caliente hasta que quede crujiente.</li>
+                            <li><strong>Servir.</strong> Agrega los fideos cocidos al tazón, vierte el caldo con pollo y decora con fideos crujientes, cebolla, cilantro y limón.</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <article class="tarjeta-receta" data-sabor="picante">
+                    <img src="images/pad-kra-pao-tarjeta-recetas-7.jpg" alt="Pad Kra Pao, salteado con albahaca sagrada">
+                    <div class="info-receta">
+                        <h2>ผัดกะเพรา</h2>
+                        <p class="nombre-plato">PAD KRA PAO</p>
+                        <p class="nivel-picante" aria-label="Nivel de picante: 3 de 5">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                        </p>
+                        <a href="#modal-pad-kra-pao" aria-label="Ver receta completa de Pad Kra Pao">→</a>
+                    </div>
+                </article>
+
+                <div class="modal" id="modal-pad-kra-pao">
+                    <div class="modal-contenido">
+                        <a href="#" class="cerrar-modal" aria-label="Cerrar receta">×</a>
+                        <h2>Pad Kra Pao</h2>
+                        <img src="images/pad-kra-pao-tarjeta-recetas-7.jpg" alt="Pad Kra Pao, salteado con albahaca sagrada">
+                        <p class="info-tiempo">Para 2 personas · Tiempo aproximado: 20 minutos</p>
+
+                        <h3>Ingredientes</h3>
+                        <ul>
+                            <li>250 g de carne molida de cerdo, pollo o res</li>
+                            <li>3 dientes de ajo</li>
+                            <li>2–4 chiles rojos</li>
+                            <li>1 taza de albahaca sagrada tailandesa (holy basil)</li>
+                            <li>2 cucharadas de salsa de pescado</li>
+                            <li>1 cucharada de salsa de soya</li>
+                            <li>1 cucharadita de salsa de ostras, opcional</li>
+                            <li>1 cucharadita de azúcar</li>
+                            <li>2 huevos</li>
+                            <li>2 porciones de arroz blanco</li>
+                            <li>Aceite vegetal</li>
+                        </ul>
+
+                        <h3>Preparación</h3>
+                        <ol>
+                            <li><strong>Triturar el ajo y el chile.</strong> Machaca o pica finamente el ajo y los chiles.</li>
+                            <li><strong>Saltear la carne.</strong> Calienta aceite en una sartén, añade el ajo y el chile. Incorpora la carne molida y cocina hasta que esté bien cocida.</li>
+                            <li><strong>Añadir las salsas y la albahaca.</strong> Agrega la salsa de pescado, la salsa de soya, la salsa de ostras y el azúcar. Incorpora la albahaca y saltea durante 1–2 minutos.</li>
+                            <li><strong>Servir.</strong> Fríe los huevos y sirve la carne sobre arroz blanco con un huevo encima.</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <article class="tarjeta-receta" data-sabor="picante">
+                    <img src="images/gaeng-tai-pla-tarjeta-recetas-8.jpg" alt="Gaeng Tai Pla, curry de tripa de pescado fermentada">
+                    <div class="info-receta">
+                        <h2>แกงไตปลา</h2>
+                        <p class="nombre-plato">GAENG TAI PLA</p>
+                        <p class="nivel-picante" aria-label="Nivel de picante: 5 de 5">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                        </p>
+                        <a href="#modal-gaeng-tai-pla" aria-label="Ver receta completa de Gaeng Tai Pla">→</a>
+                    </div>
+                </article>
+
+                <div class="modal" id="modal-gaeng-tai-pla">
+                    <div class="modal-contenido">
+                        <a href="#" class="cerrar-modal" aria-label="Cerrar receta">×</a>
+                        <h2>Gaeng Tai Pla</h2>
+                        <img src="images/gaeng-tai-pla-tarjeta-recetas-8.jpg" alt="Gaeng Tai Pla, curry de tripa de pescado fermentada">
+                        <p class="info-tiempo">Para 2 personas · Tiempo aproximado: 40 minutos</p>
+
+                        <h3>Ingredientes</h3>
+                        <ul>
+                            <li>250 g de pescado firme, como caballa</li>
+                            <li>1–2 cucharadas de pasta de curry tai pla</li>
+                            <li>1 cucharada de pasta de pescado fermentado (tai pla)</li>
+                            <li>500 ml de agua o caldo de pescado</li>
+                            <li>1 berenjena pequeña, en trozos</li>
+                            <li>100 g de brotes de bambú</li>
+                            <li>100 g de judías verdes</li>
+                            <li>2 hojas de lima kaffir</li>
+                            <li>1 tallo de limoncillo</li>
+                            <li>2–4 chiles rojos, al gusto</li>
+                            <li>1 cucharadita de azúcar, opcional</li>
+                            <li>Arroz blanco para acompañar</li>
+                        </ul>
+
+                        <h3>Preparación</h3>
+                        <ol>
+                            <li><strong>Preparar el caldo.</strong> Hierve el agua o caldo de pescado con el limoncillo y las hojas de lima kaffir durante unos minutos.</li>
+                            <li><strong>Incorporar el curry.</strong> Agrega la pasta de curry y la pasta de pescado fermentado. Revuelve hasta disolver y deja hervir suavemente.</li>
+                            <li><strong>Cocinar los vegetales.</strong> Añade la berenjena, los brotes de bambú y las judías verdes. Cocina durante 10–15 minutos.</li>
+                            <li><strong>Agregar el pescado y servir.</strong> Incorpora el pescado en trozos y cocina hasta que esté completamente cocido. Ajusta el sabor y sirve con arroz blanco.</li>
+                        </ol>
+
+                        <p class="nota-receta">
+                            <strong>Nota:</strong> El tai pla tiene un sabor muy intenso y salado. Si no lo consigues, puedes preparar una versión adaptada con pasta de curry rojo y un poco de pasta de camarón, aunque no será el sabor tradicional.
+                        </p>
+                    </div>
+                </div>
+
+                <article class="tarjeta-receta" data-sabor="salado">
+                    <img src="images/pad-pak-bung-fai-daeng-tarjeta-recetas-9.jpg" alt="Pad Pak Bung Fai Daeng, espinaca de agua salteada">
+                    <div class="info-receta">
+                        <h2>ผัดผักบุ้งไฟแดง</h2>
+                        <p class="nombre-plato">PAD PAK BUNG FAI DAENG</p>
+                        <p class="nivel-picante" aria-label="Nivel de picante: 1 de 5">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                        </p>
+                        <a href="#modal-pad-pak-bung-fai-daeng" aria-label="Ver receta completa de Pad Pak Bung Fai Daeng">→</a>
+                    </div>
+                </article>
+
+                <div class="modal" id="modal-pad-pak-bung-fai-daeng">
+                    <div class="modal-contenido">
+                        <a href="#" class="cerrar-modal" aria-label="Cerrar receta">×</a>
+                        <h2>Pad Pak Bung Fai Daeng</h2>
+                        <img src="images/pad-pak-bung-fai-daeng-tarjeta-recetas-9.jpg" alt="Pad Pak Bung Fai Daeng, espinaca de agua salteada">
+                        <p class="info-tiempo">Para 2 personas · Tiempo aproximado: 15 minutos</p>
+
+                        <h3>Ingredientes</h3>
+                        <ul>
+                            <li>300 g de espinaca de agua (morning glory o kangkung)</li>
+                            <li>4 dientes de ajo</li>
+                            <li>2–3 chiles rojos</li>
+                            <li>1 cucharada de salsa de ostras</li>
+                            <li>1 cucharada de salsa de pescado</li>
+                            <li>1 cucharadita de azúcar</li>
+                            <li>2 cucharadas de agua</li>
+                            <li>1–2 cucharadas de aceite vegetal</li>
+                        </ul>
+
+                        <h3>Preparación</h3>
+                        <ol>
+                            <li><strong>Preparar la espinaca.</strong> Lava la espinaca de agua y corta los tallos en trozos de 5–7 cm.</li>
+                            <li><strong>Calentar el wok.</strong> Calienta el aceite a fuego alto. Añade el ajo y los chiles, y saltea durante unos segundos.</li>
+                            <li><strong>Saltear la espinaca.</strong> Incorpora la espinaca, la salsa de ostras, la salsa de pescado, el azúcar y el agua. Saltea durante 1–2 minutos hasta que se marchite.</li>
+                            <li><strong>Servir.</strong> Retira del fuego y sirve inmediatamente como acompañamiento de arroz o de otros platos tailandeses.</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <article class="tarjeta-receta" data-sabor="mixto">
+                    <img src="images/panang-curry-tarjeta-recetas-10.jpg" alt="Kaeng Phanaeng, curry Panang">
+                    <div class="info-receta">
+                        <h2>แกงแพนง</h2>
+                        <p class="nombre-plato">KAENG PHANAENG</p>
+                        <p class="nivel-picante" aria-label="Nivel de picante: 2 de 5">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                            <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                        </p>
+                        <a href="#modal-kaeng-phanaeng" aria-label="Ver receta completa de Kaeng Phanaeng">→</a>
+                    </div>
+                </article>
+
+                <div class="modal" id="modal-kaeng-phanaeng">
+                    <div class="modal-contenido">
+                        <a href="#" class="cerrar-modal" aria-label="Cerrar receta">×</a>
+                        <h2>Kaeng Phanaeng (Curry panang)</h2>
+                        <img src="images/panang-curry-tarjeta-recetas-10.jpg" alt="Kaeng Phanaeng, curry Panang">
+                        <p>Curry tailandés espeso y cremoso, elaborado con pasta de curry panang, leche de coco y carne. Tiene un sabor ligeramente dulce, aromático y menos caldoso que otros currys.</p>
+                        <p class="info-tiempo">Para 2 personas · Tiempo aproximado: 30 minutos</p>
+
+                        <h3>Ingredientes</h3>
+                        <ul>
+                            <li>250 g de pollo o res en tiras</li>
+                            <li>2 cucharadas de pasta de curry panang</li>
+                            <li>400 ml de leche de coco</li>
+                            <li>3 hojas de lima kaffir, finamente cortadas</li>
+                            <li>1 cucharada de salsa de pescado</li>
+                            <li>1 cucharada de azúcar de palma o azúcar morena</li>
+                            <li>1 cucharada de maní tostado molido</li>
+                            <li>1 chile rojo en tiras, opcional</li>
+                            <li>1 cucharada de aceite vegetal, si es necesario</li>
+                            <li>Arroz jazmín para acompañar</li>
+                        </ul>
+
+                        <h3>Preparación</h3>
+                        <ol>
+                            <li><strong>Sofreír la pasta.</strong> Calienta un poco de leche de coco en una sartén. Añade la pasta de curry panang y revuelve hasta que desprenda aroma.</li>
+                            <li><strong>Cocinar la carne.</strong> Incorpora el pollo o la res y mezcla con la pasta. Añade el resto de la leche de coco.</li>
+                            <li><strong>Espesar y sazonar.</strong> Agrega el maní molido, la salsa de pescado, el azúcar y las hojas de lima kaffir. Cocina a fuego medio hasta que la salsa espese y la carne esté lista.</li>
+                            <li><strong>Servir.</strong> Decora con tiras de chile rojo y hojas de lima kaffir. Acompaña con arroz jazmín.</li>
+                        </ol>
+                    </div>
+                </div>
+                <article class="tarjeta-receta" data-sabor="dulce">
+                    <img src="images/mango_sticky_rice_tarjeta_recetas.webp" alt="Mango Sticky Rice, arroz glutinoso con mango y leche de coco">
+                    <div class="info-receta">
+                        <h2>ข้าวเหนียวมะม่วง</h2>
+                        <p class="nombre-plato">MANGO STICKY RICE</p>
+                        <p class="nivel-picante" aria-label="Nivel de picante: 0 de 5">
+                             <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                             <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                             <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                             <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                             <img src="icons/icono-fuego-apagado.svg" alt="" aria-hidden="true">
+                        </p>
+                        <a href="#modal-mango-sticky-rice" aria-label="Ver receta completa de Mango Sticky Rice">→</a>
+                    </div>
+                </article>          
+                
+                <div class="modal" id="modal-mango-sticky-rice">
+                    <div class="modal-contenido">
+                         <a href="#" class="cerrar-modal" aria-label="Cerrar receta">×</a>
+                          <h2>Mango Sticky Rice</h2>
+                          <img src="images/mango_sticky_rice_tarjeta_recetas.webp" alt="Mango Sticky Rice, arroz glutinoso con mango y leche de coco">
+                          <p class="info-tiempo">Para 2 personas · Tiempo aproximado: 40 minutos, más 3 horas de remojo del arroz</p>
+
+                           <h3>Ingredientes</h3>
+                           <ul>
+                                <li>1 taza (200 g) de arroz glutinoso</li>
+                                <li>1 taza (240 ml) de leche de coco espesa</li>
+                                <li>3 cucharadas de azúcar</li>
+                                <li>½ cucharadita de sal</li>
+                                <li>2 mangos maduros</li>
+                                <li>1 cucharada de semillas de sésamo tostadas, opcional</li>
+                                <li>1 cucharadita de maicena, para espesar la salsa (opcional)</li>
+                            </ul>
+
+                            <h3>Preparación</h3>
+                            <ol>
+                                <li><strong>Remojar el arroz.</strong> Lava el arroz glutinoso y déjalo en agua fría durante al menos 3 horas. Escúrrelo bien.</li>
+                                <li><strong>Cocinar al vapor.</strong> Colócalo en una vaporera sobre un paño húmedo y cocínalo durante 20 a 25 minutos, hasta que esté tierno y brillante.</li>
+                                <li><strong>Preparar la leche de coco.</strong> Calienta la leche de coco con el azúcar y la sal, revolviendo hasta que se disuelvan. No dejes que hierva.</li>
+                                <li><strong>Mezclar con el arroz.</strong> Vierte dos tercios de la leche de coco sobre el arroz caliente, mezcla y tapa durante 20 minutos para que la absorba.</li>
+                                <li><strong>Hacer la salsa.</strong> Con la leche de coco restante, añade una pizca de sal y la maicena disuelta en un poco de agua. Calienta hasta que espese ligeramente.</li>
+                                <li><strong>Servir.</strong> Pela y corta los mangos. Sirve el arroz con las rodajas de mango, la salsa por encima y el sésamo.</li>
+                            </ol>
+
+                            <p class="nota-receta">
+                                <strong>Consejo:</strong> Usa mangos bien maduros y dulces. El arroz es mejor tibio que frío, así que prepáralo poco antes de servir.
+                            </p>
+                    </div>
+                </div>
+
+            </section>
+        </main>
+    </div>
+
+    <script src="recetas.js"></script>
+    
+</body>
+</html>
